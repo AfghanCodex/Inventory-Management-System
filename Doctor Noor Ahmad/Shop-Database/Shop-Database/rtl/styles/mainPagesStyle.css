@@ -1,0 +1,42 @@
+
+
+.cards
+{
+    /* border: 2px solid red; */
+    height: 70vh;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 15px;
+}
+
+.Displaycard
+{
+    width: 250px;
+    height: 170px;
+    box-shadow: 1px 1px 1px gray,-1px -1px 1px gray;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.9s;
+    /* border: 2px solid red; */
+    margin-right: 4px;
+    margin-left: 4px;
+    border-left: 4px solid crimson;
+    border-radius: 20px;
+    /* border-top: 3px solid teal; */
+}
+
+.Displaycard h2
+{
+    font-size: 40px;
+    font-weight: bold;
+    color: black;
+    transition: all 0.2;
+}
+
+.Displaycard:hover{background: linear-gradient(crimson,rgb(10,40,60))}
+
+.Displaycard:hover h2{color: white;}
+
